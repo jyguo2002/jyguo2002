@@ -9,7 +9,8 @@ My research focuses on **LLM evaluation, prompt optimization, and continual lear
 ### Selected research
 
 - [Score-Preserving Continual Lasso under Task Shift](https://arxiv.org/abs/2610.32708) — Continual learning for sparse regression. **ICLR 2027**.
-- [Pair, Freeze, Correct](https://jyguo2002.github.io/#paper-pfc) — Auditing model updates with few reference labels.
-- [Is It the Edit or the Rerun?](https://jyguo2002.github.io/#paper-rerun) — Decomposing recorded repairs in reflective prompt optimization.
+- [Pair, Freeze, Correct](https://arxiv.org/abs/2612.42867) — Auditing model updates with few reference labels.
+- [Is It the Edit or the Rerun?](https://arxiv.org/abs/2612.42874) — Decomposing recorded repairs in reflective prompt optimization.
 
 I'm looking for **2027 summer research internships** and am also open to research collaborations. Feel free to [reach out](mailto:jxg6178@psu.edu)!
+
